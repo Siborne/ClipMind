@@ -93,6 +93,17 @@ npm run build:linux
 - **Better-SQLite3**: 高性能的 SQLite 数据库驱动
 - **Electron-Builder**: 强大的应用打包工具
 
+## ❓ 常见问题 (FAQ)
+
+### Q: 为什么无法粘贴图片？
+A: 请确保您复制的是图片数据而不是图片文件。目前 ClipMind 主要支持直接复制的图片内容。
+
+### Q: 快捷键冲突怎么办？
+A: 您可以在设置页面自定义唤出快捷键，避免与其他软件冲突。
+
+### Q: 数据存储在哪里？
+A: 所有数据存储在本地 SQLite 数据库中，Windows 路径通常为 `%APPDATA%/clipmind/data/clipboard.db`。
+
 ## 📝 许可证
 
 本项目基于 [MIT 许可证](./LICENSE) 开源。
